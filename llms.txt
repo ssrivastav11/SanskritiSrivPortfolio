@@ -7,7 +7,7 @@ Sanskriti is an Associate Product Manager at AlgoZenith Technologies, working on
 Open to full-time roles in product management, project and program management, and founder's office.
 
 ## Pages
-- [Portfolio](https://sanskritisriv.me/): notes, experience, projects, toolkit, credentials and contact
+- [Portfolio](https://ssrivastav11.github.io/SanskritiSrivPortfolio/): notes, experience, projects, toolkit, credentials and contact
 
 ## Notes
 - How to create a product launch video using Claude Opus 5.5
